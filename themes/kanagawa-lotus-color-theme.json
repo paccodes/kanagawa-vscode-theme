@@ -64,7 +64,7 @@
     "editorIndentGuide.background1": "#E7DBA0",
     "editorLineNumber.foreground": "#766B90",
     "editorMarkerNavigation.background": "#E4D794",
-    "editorRuler.foreground": "#ff0000",
+    "editorRuler.foreground": "#E4D794",
     "editorSuggestWidget.background": "#C7D7E0",
     "editorSuggestWidget.border": "#C7D7E0",
     "editorSuggestWidget.selectedBackground": "#B5CBD2",
